@@ -9,13 +9,14 @@
 <br/>
 
 [![Website](https://img.shields.io/badge/Blog-sajidmahmood.com-2EE6A6?style=for-the-badge&logo=hugo&logoColor=white&labelColor=0b0f17)](https://sajidmahmood.com)
-[![Wiki](https://img.shields.io/badge/Notes_Wiki-wiki.sajidmahmood.com-60A5FA?style=for-the-badge&logo=readthedocs&logoColor=white&labelColor=0b0f17)](https://wiki.sajidmahmood.com)
+[![Wiki](https://img.shields.io/badge/Gray_Matter_Wiki-wiki.sajidmahmood.com-60A5FA?style=for-the-badge&logo=readthedocs&logoColor=white&labelColor=0b0f17)](https://wiki.sajidmahmood.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-abuturabofficial-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0b0f17)](https://www.linkedin.com/in/abuturabofficial)
 
 [![Mastodon](https://img.shields.io/badge/Mastodon-@abuturab-6364FF?style=flat-square&logo=mastodon&logoColor=white)](https://mastodon.social/@abuturab)
 [![X](https://img.shields.io/badge/X-@abuturabofcl-000000?style=flat-square&logo=x&logoColor=white)](https://x.com/abuturabofcl)
 [![TryHackMe](https://img.shields.io/badge/TryHackMe-abuturabofficial-212C42?style=flat-square&logo=tryhackme&logoColor=white)](https://tryhackme.com/p/abuturabofficial)
 [![Credly](https://img.shields.io/badge/Credly-abuturabofficial-FF6B00?style=flat-square&logo=credly&logoColor=white)](https://www.credly.com/users/abuturabofficial)
+[![Khan Academy](https://img.shields.io/badge/Khan_Academy-abuturabofficial-14BF96?style=flat-square&logo=khanacademy&logoColor=white)](https://www.khanacademy.org/profile/abuturabofficial/)
 [![Coursera](https://img.shields.io/badge/Coursera-abuturabofficial-0056D2?style=flat-square&logo=coursera&logoColor=white)](https://www.coursera.org/learner/abuturabofficial)
 [![RSS](https://img.shields.io/badge/RSS-Subscribe-F26522?style=flat-square&logo=rss&logoColor=white)](https://sajidmahmood.com/index.xml)
 
@@ -71,7 +72,7 @@ $ cat principles.txt
 | May 05, 2026 | [Linux Directories Simplified](https://sajidmahmood.com/linux-directories/) |
 | May 04, 2026 | [Hugo Theme Stack: Make Avatar Image Respond With Light and Dark Theme](https://sajidmahmood.com/hugo-avatar-change-with-theme/) |
 | Apr 30, 2026 | [ThinkPad: Linux Battery Monitoring and Charge Control](https://sajidmahmood.com/thinkpad-battery-monitoring-and-charge-control/) |
-| Apr 28, 2026 | [Arch Linux: How to Fix KVM Virtual Machine's Internet Not Working with the Firewall Enabled](https://sajidmahmood.com/fix-virt-manager-internet-issue/) |
+| Apr 28, 2026 | [Arch Linux: Fix KVM VM's Internet Not Working with the Firewall Enabled](https://sajidmahmood.com/fix-virt-manager-internet-issue/) |
 | Apr 23, 2026 | [Thunar File Manager: Open any Terminal via Open Terminal Here](https://sajidmahmood.com/thunar-open-terminal/) |
 | Apr 08, 2026 | [ImageMagick: A CLI Tool for Quick Image Manipulation](https://sajidmahmood.com/imagemagick-tips-and-tricks/) |
 | Feb 23, 2026 | [Fedora Workstation: Things to Do After Installation](https://sajidmahmood.com/fedora-post-installation-guide/) |
@@ -118,6 +119,18 @@ $ cat principles.txt
 
 </details>
 
+## 📚 The Gray Matter Wiki
+
+My course notes and study material, continuously updated: **[wiki.sajidmahmood.com](https://wiki.sajidmahmood.com)** · [source](https://github.com/abuturabofficial/w3-notes)
+
+| Track | Notes on |
+|-------|----------|
+| 🛡️ [Cybersecurity & Networks](https://wiki.sajidmahmood.com/cybersecurity-and-networks/index.html) | IBM Cybersecurity Analyst, Usable Security, CompTIA Security+ (SY0-701) and Network+ (N10-009) study notes, Cisco CCNA 200-301 (in progress) |
+| 🖥️ [IT & SysAdmin](https://wiki.sajidmahmood.com/it-and-sysadmin/index.html) | Google IT Support, IBM IT Support |
+| ☁️ [DevOps & Cloud](https://wiki.sajidmahmood.com/devops-and-cloud/index.html) | IBM DevOps and Software Engineering |
+| 🐍 [CS & Programming](https://wiki.sajidmahmood.com/cs-and-programming/index.html) | Computer Science Theory, CS50P, Automate the Boring Stuff with Python |
+| 📈 [Digital Marketing](https://wiki.sajidmahmood.com/digital-marketing/index.html) | Google SEO specialization |
+
 ## 📊 GitHub Stats
 
 <div align="center">
@@ -131,12 +144,12 @@ $ cat principles.txt
 
 ## 🔐 Get in Touch
 
-- 📧 Email: [thesajid@proton.me](mailto:thesajid@proton.me)   
+- 📧 Email: via the contact page on [sajidmahmood.com/about](https://sajidmahmood.com/about/)
 - 🔑 PGP: [public key](https://keys.openpgp.org/vks/v1/by-fingerprint/1561AB4B0D17ECA0A92D2C29B46E542E8DEB33B5) · fingerprint `1561 AB4B 0D17 ECA0 A92D  2C29 B46E 542E 8DEB 33B5`
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0b0f17,100:2EE6A6&height=100&section=footer" width="100%" alt="" />
+<img src="./assets/footer-wave.svg" width="100%" alt="" />
 
 *One line of code, one innovation, and one secured step at a time.* 🚀
 
