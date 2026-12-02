@@ -149,9 +149,9 @@ My course notes and study material, continuously updated: **[wiki.sajidmahmood.c
 
 <div align="center">
 
-<!-- <img src="./assets/footer-wave.svg" width="100%" alt="" /> -->
+<img src="./assets/footer-wave.svg" width="100%" alt="" />
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0b0f17,100:2EE6A6&height=100&section=footer" width="100%" alt="" />
+<!-- <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0b0f17,100:2EE6A6&height=100&section=footer" width="100%" alt="" /> -->
 
 *One line of code, one innovation, and one secured step at a time.* 🚀
 
